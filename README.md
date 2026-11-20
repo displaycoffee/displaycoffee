@@ -9,7 +9,9 @@ I've been coding for as long as I can remember (fifteen years or more) and speci
 I'm not sure I've got the pixels in order yet, but I love what I do. It is my hope that this passion will bring a little light (and magic) to the world. 🌎
 
 ☕ **[Portfolio](https://display.coffee)**<br />
-📖 **Languages** - HTML5, CSS, Sass, CSS Modules, JavaScript, TypeScript, PHP<br />
-🖼️ **Frameworks and libraries** - React, Angular, jQuery, Tailwind CSS, Express, Framer Motion, Astro, Next.js<br />
-🛠️ **Tools and methodologies** - TanStack Query, Vite, Webpack, GraphQL, REST APIs, Cypress, Node.js, Claude Code, Gemini, View Transitions API, Performance Optimization, Core Web Vitals, Storybook, Figma, Vercel<br />
-📝 **CMS** - eCommerce platforms (Shopify, BigCommerce, Magento2, etc.), WordPress, WHMCS, phpBB
+📖 **Languages** - HTML5, CSS, Sass, JavaScript, TypeScript, PHP<br />
+🖼️ **Frameworks and libraries** - React, Next.js, Astro, Tailwind CSS, CSS Modules, CSS-in-JS (Emotion)<br />
+🧩 **Design systems and accessibility** - Design tokens, Storybook, Figma, WCAG, semantic HTML, View Transitions API<br />
+🛠️ **Tools** - Vite, Webpack, TanStack Query, TanStack Router, GraphQL, REST APIs, Node.js, Cypress, Lighthouse, ESLint, Vercel, AI-assisted development (Claude Code, Gemini)<br />
+⚙️ **Practices** - Performance optimization, Core Web Vitals, A/B testing, code review and mentoring<br />
+📝 **CMS** - eCommerce platforms (Shopify, BigCommerce, Magento 2, etc.), WordPress (including headless)
